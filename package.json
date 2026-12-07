@@ -1,0 +1,30 @@
+{
+  "name": "truvian-trade-desk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Truvian Trade Desk: supplier quotes landed on real UK and EU tariffs, with Telegraph checks",
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "test": "tsx src/scripts/test-trade.ts",
+    "decide": "tsx src/scripts/trade-intel.ts",
+    "monitor": "tsx src/scripts/trade-intel.ts --monitor",
+    "dry": "tsx src/scripts/trade-intel.ts --dry",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.4.15",
+    "@solana/web3.js": "^1.99.0",
+    "@x402/core": "^2.32.0",
+    "@x402/evm": "^2.32.0",
+    "@x402/fetch": "^2.32.0",
+    "dotenv": "^17.4.2",
+    "fastify": "^5.11.2",
+    "viem": "^2.55.10"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "tsx": "^4.23.5",
+    "typescript": "^7.0.2"
+  }
+}
